@@ -10,7 +10,7 @@ public class Product {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private int id;
-    private String product_name;
+    private String name;
     private String brand;
     private double price;
     private int stock;
